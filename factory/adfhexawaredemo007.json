@@ -1,0 +1,15 @@
+{
+	"name": "adfhexawaredemo007",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "543bedfd-5d06-4950-a337-6457e42d3662",
+		"tenantId": "074d038e-0ce8-4795-bf65-256031e46d77"
+	}
+}
